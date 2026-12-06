@@ -134,6 +134,9 @@ Explore prominent open-source deepfake detectors, audio anti-spoofing models, sy
 24. **[ftralliance/defakepy](https://github.com/ftralliance/defakepy)** [![GitHub stars](https://img.shields.io/github/stars/ftralliance/defakepy?style=social&color=white)](https://github.com/ftralliance/defakepy/stargazers) 🌟  
     *Modular Python library integrating ensemble forensic techniques and C2PA provenance validators for multimodal synthetic media analysis.*
 
+25. **[ptr6kmk4cf-ui/fennex](https://github.com/ptr6kmk4cf-ui/fennex)** [![GitHub stars](https://img.shields.io/github/stars/ptr6kmk4cf-ui/fennex?style=social&color=white)](https://github.com/ptr6kmk4cf-ui/fennex/stargazers)  
+    *Free script and WordPress plugin that reads C2PA / IPTC AI labels in the browser and warns before labelled images and videos are shown (reads labels only; no detector for unlabelled media yet).*
+
 ---
 
 ## 🔬 Forensic Architectures & Frameworks
